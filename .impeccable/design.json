@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-06-24T00:00:00.000Z",
+  "title": "Design System: Scanfrost",
+  "extensions": {
+    "colorMeta": {
+      "scanfrost-red": {
+        "role": "primary",
+        "displayName": "Scanfrost Red",
+        "canonical": "oklch(0.51 0.22 27)",
+        "tonalRamp": [
+          "oklch(0.15 0.18 27)",
+          "oklch(0.25 0.21 27)",
+          "oklch(0.35 0.22 27)",
+          "oklch(0.44 0.22 27)",
+          "oklch(0.51 0.22 27)",
+          "oklch(0.65 0.16 27)",
+          "oklch(0.80 0.09 27)",
+          "oklch(0.95 0.04 27)"
+        ]
+      },
+      "scanfrost-red-dark": {
+        "role": "primary",
+        "displayName": "Scanfrost Red Deep",
+        "canonical": "oklch(0.44 0.22 27)",
+        "tonalRamp": []
+      },
+      "scanfrost-red-light": {
+        "role": "primary",
+        "displayName": "Scanfrost Red Whisper",
+        "canonical": "oklch(0.95 0.04 27)",
+        "tonalRamp": []
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Near-Black Ink",
+        "canonical": "oklch(0.13 0.005 260)",
+        "tonalRamp": [
+          "oklch(0.05 0.005 260)",
+          "oklch(0.13 0.005 260)",
+          "oklch(0.22 0.005 260)",
+          "oklch(0.30 0.004 260)",
+          "oklch(0.42 0.004 260)",
+          "oklch(0.55 0.003 260)",
+          "oklch(0.70 0.002 260)",
+          "oklch(0.85 0.001 260)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(0.42 0.005 260)",
+        "tonalRamp": []
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "canonical": "oklch(0.62 0.005 260)",
+        "tonalRamp": []
+      },
+      "bg-white": {
+        "role": "neutral",
+        "displayName": "True White",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.10 0 0)",
+          "oklch(0.25 0 0)",
+          "oklch(0.40 0 0)",
+          "oklch(0.55 0 0)",
+          "oklch(0.70 0 0)",
+          "oklch(0.82 0 0)",
+          "oklch(0.91 0 0)",
+          "oklch(1 0 0)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "oklch(0.975 0 0)",
+        "tonalRamp": []
+      },
+      "surface-alt": {
+        "role": "neutral",
+        "displayName": "Surface Alt",
+        "canonical": "oklch(0.95 0 0)",
+        "tonalRamp": []
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "canonical": "oklch(0.91 0 0)",
+        "tonalRamp": []
+      },
+      "border-strong": {
+        "role": "neutral",
+        "displayName": "Border Strong",
+        "canonical": "oklch(0.82 0 0)",
+        "tonalRamp": []
+      },
+      "product-tile": {
+        "role": "neutral",
+        "displayName": "Product Tile Dark",
+        "canonical": "oklch(0.13 0 0)",
+        "tonalRamp": [
+          "oklch(0.05 0 0)",
+          "oklch(0.09 0 0)",
+          "oklch(0.13 0 0)",
+          "oklch(0.18 0 0)",
+          "oklch(0.25 0 0)",
+          "oklch(0.35 0 0)",
+          "oklch(0.50 0 0)",
+          "oklch(0.70 0 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero H1 only. One instance per page. text-wrap: balance applied." },
+      "headline": { "displayName": "Headline", "purpose": "Section H2s. Used sparingly; not every section earns a headline." },
+      "title": { "displayName": "Title", "purpose": "Product names, card headings, sub-section titles." },
+      "body": { "displayName": "Body", "purpose": "Descriptions and prose. Max 65ch line length in paragraph blocks." },
+      "label": { "displayName": "Label", "purpose": "Nav links, button text, chip text, small supporting UI. System workhorse." }
+    },
+    "shadows": [
+      {
+        "name": "hover-lift",
+        "value": "0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1)",
+        "purpose": "Product cards and category tiles on :hover. Signals interactivity. Never on inert elements."
+      },
+      {
+        "name": "scroll-hairline",
+        "value": "0 1px 0 0 oklch(0.91 0 0)",
+        "purpose": "Sticky header scroll state — a 1px separator that appears when content scrolls under the header."
+      }
+    ],
+    "motion": [
+      {
+        "name": "expo-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All entrance animations and hover transitions. Decelerates sharply; feels responsive, not floaty."
+      },
+      {
+        "name": "hero-text-enter",
+        "value": "0.7s cubic-bezier(0.16, 1, 0.3, 1) both — translate(0, 28px) → origin; staggered 0/0.1s/0.2s per line",
+        "purpose": "Hero headline, tagline, and CTA entrance on page load."
+      },
+      {
+        "name": "hero-image-enter",
+        "value": "0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both — opacity + scale(1.03) → origin",
+        "purpose": "Product grid panel entrance. Slightly longer than text to follow after."
+      },
+      {
+        "name": "scroll-reveal",
+        "value": "0.55s cubic-bezier(0.16, 1, 0.3, 1) both — translate(0, 24px) → origin; animation-timeline: view(); range: entry 0% entry 28%",
+        "purpose": "Section content reveals on scroll. Guarded by @supports (animation-timeline: view())."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "container", "value": "1200px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main call-to-action. One per visual region. Full-radius pill, Scanfrost Red fill.",
+      "html": "<button class=\"ds-btn-primary\">Explore Products <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/><polyline points=\"12 5 19 12 12 19\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; background: oklch(0.51 0.22 27); color: #fff; border: none; border-radius: 9999px; padding: 12px 24px; font-family: 'Sora', system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; line-height: 1; cursor: pointer; transition: background 0.2s cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover { background: oklch(0.44 0.22 27); } .ds-btn-primary:focus-visible { outline: 2px solid oklch(0.51 0.22 27); outline-offset: 2px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action. Full-radius pill, neutral border.",
+      "html": "<button class=\"ds-btn-ghost\">Find a Dealer</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; gap: 8px; background: transparent; color: oklch(0.13 0.005 260); border: 1.5px solid oklch(0.82 0 0); border-radius: 9999px; padding: 12px 24px; font-family: 'Sora', system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; line-height: 1; cursor: pointer; transition: border-color 0.2s; } .ds-btn-ghost:hover { border-color: oklch(0.13 0.005 260); } .ds-btn-ghost:focus-visible { outline: 2px solid oklch(0.51 0.22 27); outline-offset: 2px; }"
+    },
+    {
+      "name": "Contact Button",
+      "kind": "button",
+      "refersTo": "button-contact",
+      "description": "Nav-register action. Brand-border ghost, fills red on hover.",
+      "html": "<button class=\"ds-btn-contact\">Contact Us</button>",
+      "css": ".ds-btn-contact { display: inline-flex; align-items: center; background: transparent; color: oklch(0.51 0.22 27); border: 1.5px solid oklch(0.51 0.22 27); border-radius: 9999px; padding: 6px 16px; font-family: 'Sora', system-ui, sans-serif; font-size: 0.8125rem; font-weight: 600; line-height: 1.4; cursor: pointer; transition: background 0.2s, color 0.2s; } .ds-btn-contact:hover { background: oklch(0.51 0.22 27); color: #fff; } .ds-btn-contact:focus-visible { outline: 2px solid oklch(0.51 0.22 27); outline-offset: 2px; }"
+    },
+    {
+      "name": "Product Card",
+      "kind": "card",
+      "refersTo": "card-product",
+      "description": "Central repeating unit. Dark product stage, price as primary info, full-width ghost CTA.",
+      "html": "<article class=\"ds-card-product\"><div class=\"ds-card-product__stage\"><img src=\"https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=400&q=80\" alt=\"Scanfrost refrigerator\" class=\"ds-card-product__img\" /></div><div class=\"ds-card-product__body\"><h3 class=\"ds-card-product__name\">518L Side by Side Refrigerator</h3><p class=\"ds-card-product__price\">₦1,280,000</p><ul class=\"ds-card-product__chips\"><li>518L</li><li>Inverter</li><li>No Frost</li></ul><button class=\"ds-card-product__cta\">View Product</button></div></article>",
+      "css": ".ds-card-product { display: flex; flex-direction: column; overflow: hidden; border-radius: 12px; border: 1px solid oklch(0.91 0 0); background: #fff; transition: box-shadow 0.2s; width: 260px; } .ds-card-product:hover { box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1); } .ds-card-product__stage { background: oklch(0.13 0 0); aspect-ratio: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; } .ds-card-product__img { width: calc(100% - 48px); height: calc(100% - 48px); object-fit: contain; transition: transform 0.3s cubic-bezier(0.16,1,0.3,1); } .ds-card-product:hover .ds-card-product__img { transform: scale(1.04); } .ds-card-product__body { display: flex; flex-direction: column; padding: 16px; flex: 1; } .ds-card-product__name { font-family: 'Sora', system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; color: oklch(0.13 0.005 260); margin: 0 0 6px; line-height: 1.4; } .ds-card-product__price { font-family: 'Sora', system-ui, sans-serif; font-size: 1.125rem; font-weight: 700; color: oklch(0.13 0.005 260); margin: 0 0 12px; } .ds-card-product__chips { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0 0 16px; padding: 0; } .ds-card-product__chips li { border: 1px solid oklch(0.91 0 0); border-radius: 9999px; padding: 2px 8px; font-family: 'Sora', system-ui, sans-serif; font-size: 0.6875rem; font-weight: 500; color: oklch(0.42 0.005 260); } .ds-card-product__cta { display: flex; align-items: center; justify-content: center; border: 1.5px solid oklch(0.51 0.22 27); border-radius: 9999px; padding: 8px 16px; font-family: 'Sora', system-ui, sans-serif; font-size: 0.8125rem; font-weight: 600; color: oklch(0.51 0.22 27); background: transparent; cursor: pointer; transition: background 0.2s, color 0.2s; margin-top: auto; } .ds-card-product__cta:hover { background: oklch(0.51 0.22 27); color: #fff; }"
+    },
+    {
+      "name": "Feature Chip",
+      "kind": "chip",
+      "refersTo": "chip-spec",
+      "description": "Non-interactive product spec label. Border-only pill, muted text.",
+      "html": "<ul class=\"ds-chips\"><li class=\"ds-chip\">518L</li><li class=\"ds-chip\">Inverter</li><li class=\"ds-chip\">No Frost</li></ul>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; } .ds-chip { border: 1px solid oklch(0.91 0 0); border-radius: 9999px; padding: 2px 8px; font-family: 'Sora', system-ui, sans-serif; font-size: 0.6875rem; font-weight: 500; color: oklch(0.42 0.005 260); }"
+    },
+    {
+      "name": "Trust Item",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Trust bar unit: circular icon container + title + description. Used in 4-column grid.",
+      "html": "<div class=\"ds-trust-item\"><span class=\"ds-trust-item__icon\" aria-hidden=\"true\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/><polyline points=\"9 12 11 14 15 10\"/></svg></span><div><p class=\"ds-trust-item__title\">Genuine Warranty</p><p class=\"ds-trust-item__desc\">Official warranty on all Scanfrost products.</p></div></div>",
+      "css": ".ds-trust-item { display: flex; align-items: flex-start; gap: 16px; } .ds-trust-item__icon { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid oklch(0.91 0 0); background: oklch(0.975 0 0); color: oklch(0.42 0.005 260); } .ds-trust-item__title { font-family: 'Sora', system-ui, sans-serif; font-size: 0.875rem; font-weight: 700; color: oklch(0.13 0.005 260); margin: 0 0 2px; } .ds-trust-item__desc { font-family: 'Sora', system-ui, sans-serif; font-size: 0.8125rem; font-weight: 400; color: oklch(0.42 0.005 260); line-height: 1.4; margin: 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Trusted Workshop",
+    "overview": "Scanfrost presents itself as a brand that has earned its place in Nigerian homes — not through marketing gloss, but through product reliability and service reach. The design system carries the weight of real information: prices in Naira, regional dealers, official warranty language. It is a space where a product can be examined honestly.\n\nThe system is built on a clean white-and-surface ground with brand red entering only at intent — CTAs, active states, brand marks. The signature product tile inverts this: products float on near-black (oklch(0.13 0 0)) in studio-light conditions, isolating each appliance for clear evaluation. Two visual worlds coexist — the white information layer and the dark product stage — held together by the full-radius pill language and Sora's geometric warmth.\n\nThis is not the cold minimalism of generic international electronics sites, nor the visual noise of local e-commerce. It is warm authority: approachable enough to feel local, confident enough to feel premium.",
+    "keyCharacteristics": [
+      "Single typeface (Sora), extreme weight contrast — 800 display vs 400 body",
+      "Scanfrost Red appears at punctuation only: CTAs, active states, brand mark, focus rings",
+      "Products staged on near-black (oklch(0.13 0 0)) for studio isolation; never on white",
+      "Full-radius pills for all interactive elements — the pill is the brand shape",
+      "Generous section whitespace (5rem vertical); rhythm through space, not ornament",
+      "Nigerian context by default: ₦ Naira pricing, Lagos dealer map, warranty and service-centre language"
+    ],
+    "rules": [
+      {
+        "name": "The One-Red Rule",
+        "body": "Scanfrost Red is a punctuation mark, not a wash. If a screen starts to feel red, the balance has broken. The dominant surface is always white or a neutral step. Red enters at exactly one active element per region.",
+        "section": "colors"
+      },
+      {
+        "name": "The Weight-Contrast Rule",
+        "body": "Any pairing of a heading element with body text must span at least 300 font-weight units (e.g. 800 display with 400 body; 700 title with 400 description). A 600/500 pairing collapses distinction at small mobile sizes — prohibited.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Every surface starts without shadow. A shadow signals affordance (hover) or positional separation (sticky header). Adding a shadow to a non-interactive, non-sticky element is prohibited — it trains users to misread what can be clicked.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use Scanfrost Red exclusively for interactive intent — primary CTAs, active states, brand marks, focus outlines. One per region. Scarcity is the source of authority.",
+      "Do stage every product image on near-black (oklch(0.13 0 0)) with object-contain and at least 24px padding. Never crop an appliance. Never place a product image on a white or tinted background.",
+      "Do display all prices in ₦ Naira format with comma separators (e.g. ₦1,280,000) — Nigerian context is not optional.",
+      "Do apply text-wrap: balance to H1–H3 elements for even line breaks.",
+      "Do maintain the single-typeface system — weight contrast (800 ↔ 400) carries hierarchy.",
+      "Do use full-radius pills for all buttons and chips — the pill is the system's interactive signature.",
+      "Do use @supports (animation-timeline: view()) guards for scroll-driven reveals — never gate content visibility on an unsupported animation."
+    ],
+    "donts": [
+      "Don't use gradient text (background-clip: text with a gradient fill) — explicitly prohibited per PRODUCT.md anti-references.",
+      "Don't use glassmorphism as a decorative pattern — no frosted-panel sections, no glass card grids.",
+      "Don't add a small uppercase tracked eyebrow above every section heading — AI scaffold, not Scanfrost brand voice.",
+      "Don't use Scanfrost Red as a section background fill or a tonal surface wash — it must remain a punctuation mark.",
+      "Don't show lifestyle images (people, kitchen interiors, room decor) in product tiles or category cards — electronics and appliances only.",
+      "Don't add shadows to non-interactive or non-sticky elements — shadows signal affordance, not depth.",
+      "Don't introduce a second typeface — no paired serif, no monospace label font alongside Sora.",
+      "Don't replicate generic international electronics cold-minimalism (zero warmth, no pricing context, no local dealer anchoring).",
+      "Don't replicate cluttered local e-commerce patterns (competing CTAs, excessive promotional banners, dense misaligned product grids, low-trust visual noise)."
+    ]
+  }
+}
